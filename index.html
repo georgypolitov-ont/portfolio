@@ -1,0 +1,1339 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Georgy Politov — Senior Product Manager · B2B SaaS · AI/ML Products</title>
+<meta name="description" content="Portfolio of Georgy Politov — Senior Product Manager focused on B2B SaaS and AI/ML products. Discovery, strategy, delivery, analytics, go-to-market." />
+<meta name="author" content="Georgy Politov" />
+<meta name="theme-color" content="#0B0D12" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Georgy Politov — Senior Product Manager | B2B SaaS | AI/ML" />
+<meta property="og:description" content="Portfolio & selected product case studies. Ontico · Floks · Megainsight · Sammy." />
+<meta property="og:type" content="website" />
+
+<!-- Tailwind via CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<script>
+  // Tailwind config — premium palette and typography
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          ink: {
+            950: '#07080C',
+            900: '#0B0D12',
+            850: '#0F1218',
+            800: '#141822',
+            700: '#1B2030',
+            600: '#242A3D',
+            500: '#2E3550',
+          },
+          accent: {
+            50:  '#EEF2FF',
+            200: '#C7D2FE',
+            400: '#818CF8',
+            500: '#6366F1',
+            600: '#4F46E5',
+            700: '#4338CA',
+          },
+          mint: {
+            400: '#34D8B6',
+            500: '#10B981',
+          },
+          plum: '#B78BFF',
+        },
+        fontFamily: {
+          display: ['"Instrument Serif"', 'ui-serif', 'Georgia', 'serif'],
+          sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace'],
+        },
+        boxShadow: {
+          glow: '0 0 0 1px rgba(255,255,255,0.04), 0 20px 60px -20px rgba(99,102,241,0.35)',
+          card: '0 1px 0 rgba(255,255,255,0.04) inset, 0 20px 60px -30px rgba(0,0,0,0.6)',
+        },
+        backgroundImage: {
+          'radial-hero': 'radial-gradient(1200px 600px at 20% -10%, rgba(99,102,241,0.25), transparent 60%), radial-gradient(900px 500px at 90% 10%, rgba(183,139,255,0.18), transparent 55%), radial-gradient(800px 500px at 50% 110%, rgba(52,216,182,0.12), transparent 60%)',
+        },
+        animation: {
+          'fade-up': 'fadeUp .8s ease-out both',
+          'shimmer': 'shimmer 3s linear infinite',
+        },
+        keyframes: {
+          fadeUp: { '0%': { opacity: 0, transform: 'translateY(16px)' }, '100%': { opacity: 1, transform: 'translateY(0)' } },
+          shimmer: { '0%': { backgroundPosition: '-200% 0' }, '100%': { backgroundPosition: '200% 0' } },
+        }
+      }
+    }
+  }
+</script>
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<style>
+  :root { color-scheme: dark; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-feature-settings: "ss01","cv11","cv02";
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  /* Grain overlay for a premium editorial feel */
+  .grain::before{
+    content:""; position:fixed; inset:0; pointer-events:none; z-index:1;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.035 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+    mix-blend-mode: overlay; opacity:.5;
+  }
+  /* Reveal on scroll */
+  .reveal { opacity: 0; transform: translateY(20px); transition: opacity .8s ease, transform .8s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* Gradient text */
+  .grad-text {
+    background: linear-gradient(100deg, #E6E9F5 0%, #C7D2FE 35%, #B78BFF 60%, #34D8B6 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+  .grad-line {
+    background: linear-gradient(90deg, transparent, rgba(199,210,254,.35), transparent);
+    height:1px;
+  }
+
+  /* Card glow border */
+  .card {
+    position:relative; background: linear-gradient(180deg, rgba(20,24,34,.85), rgba(15,18,24,.85));
+    border: 1px solid rgba(255,255,255,0.06);
+    border-radius: 20px;
+    backdrop-filter: blur(8px);
+  }
+  .card::before{
+    content:""; position:absolute; inset:-1px; border-radius:inherit; padding:1px;
+    background: linear-gradient(140deg, rgba(99,102,241,.35), rgba(183,139,255,.15), transparent 50%);
+    -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+    -webkit-mask-composite: xor; mask-composite: exclude; pointer-events:none; opacity:.6;
+  }
+  .card:hover { transform: translateY(-2px); transition: transform .4s ease; }
+
+  /* Chip */
+  .chip { display:inline-flex; align-items:center; gap:.4rem; padding:.35rem .65rem; border-radius:999px;
+          background:rgba(255,255,255,0.03); border:1px solid rgba(255,255,255,0.07);
+          font-size:.72rem; letter-spacing:.02em; color:#C7D2FE; }
+  .chip .dot { width:5px; height:5px; border-radius:50%; background:#34D8B6; box-shadow:0 0 10px #34D8B6; }
+
+  /* Primary button */
+  .btn-primary {
+    position:relative; overflow:hidden;
+    background: linear-gradient(180deg, #6366F1, #4338CA);
+    color:white; border:1px solid rgba(255,255,255,.12);
+    box-shadow: 0 10px 30px -10px rgba(99,102,241,.6);
+  }
+  .btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+  .btn-primary::after{
+    content:""; position:absolute; inset:0;
+    background: linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent);
+    transform: translateX(-100%); transition: transform .8s ease;
+  }
+  .btn-primary:hover::after{ transform: translateX(100%); }
+
+  .btn-ghost {
+    background: rgba(255,255,255,.02); border:1px solid rgba(255,255,255,.09); color:#E6E9F5;
+  }
+  .btn-ghost:hover { background: rgba(255,255,255,.05); }
+
+  /* Active nav state */
+  .nav-link { color: rgba(230,233,245,.65); transition: color .2s ease; }
+  .nav-link:hover { color:#fff; }
+  .nav-link.active { color:#fff; }
+  .nav-link.active::after{
+    content:""; display:block; height:2px; border-radius:2px; margin-top:4px;
+    background: linear-gradient(90deg,#6366F1,#B78BFF);
+  }
+
+  /* Mock interface frames */
+  .mock {
+    border-radius: 16px; overflow:hidden; position:relative;
+    background: linear-gradient(180deg, #0f1218, #0b0d12);
+    border: 1px solid rgba(255,255,255,.06);
+  }
+  .mock .bar { height:28px; display:flex; align-items:center; gap:6px; padding:0 12px;
+                background: rgba(255,255,255,0.03); border-bottom:1px solid rgba(255,255,255,.05); }
+  .mock .bar span { width:10px; height:10px; border-radius:50%; background:#2E3550; }
+  .mock .bar span:nth-child(1){ background:#ff5f57aa; }
+  .mock .bar span:nth-child(2){ background:#febc2eaa; }
+  .mock .bar span:nth-child(3){ background:#28c840aa; }
+
+  .glow-divider { background: linear-gradient(90deg, transparent, rgba(99,102,241,.45), rgba(183,139,255,.35), transparent); height:1px; }
+
+  /* Subtle shimmering underline */
+  .shimmer {
+    background: linear-gradient(90deg, rgba(230,233,245,.0), rgba(230,233,245,.6), rgba(230,233,245,.0));
+    background-size: 200% 100%;
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+  }
+
+  /* Print-friendly fallback (recruiters saving PDF) */
+  @media print {
+    .no-print { display:none !important; }
+    body { background:#fff; color:#000; }
+  }
+</style>
+</head>
+
+<body class="bg-ink-950 text-[#E6E9F5] font-sans antialiased relative overflow-x-hidden grain">
+
+<!-- Ambient background gradient -->
+<div class="fixed inset-0 -z-10 bg-radial-hero"></div>
+<div class="fixed inset-0 -z-10 bg-[linear-gradient(180deg,#07080C_0%,#0B0D12_40%,#07080C_100%)]"></div>
+<!-- Subtle grid -->
+<div class="fixed inset-0 -z-10 opacity-[0.05] bg-[linear-gradient(rgba(255,255,255,.5)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.5)_1px,transparent_1px)] bg-[size:56px_56px] [mask-image:radial-gradient(ellipse_at_center,black_40%,transparent_75%)]"></div>
+
+<!-- ========================== NAV ========================== -->
+<header class="sticky top-0 z-50 no-print">
+  <div class="backdrop-blur-md bg-ink-950/60 border-b border-white/5">
+    <nav class="max-w-7xl mx-auto px-6 lg:px-10 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3 group">
+        <span class="relative grid place-items-center w-8 h-8 rounded-lg bg-gradient-to-br from-accent-600 to-plum shadow-glow">
+          <span class="font-display text-lg leading-none">g</span>
+        </span>
+        <span class="font-medium tracking-tight">Georgy&nbsp;Politov</span>
+        <span class="hidden sm:inline text-xs text-white/40">— Senior PM</span>
+      </a>
+      <div class="hidden md:flex items-center gap-7 text-sm">
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#impact">Impact</a>
+        <a class="nav-link" href="#work">Work</a>
+        <a class="nav-link" href="#ontico">Ontico</a>
+        <a class="nav-link" href="#floks">Floks</a>
+        <a class="nav-link" href="#toolkit">Toolkit</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <div class="flex items-center gap-2">
+        <a href="mailto:georgypolitov@yahoo.com" class="hidden sm:inline-flex btn-ghost text-sm px-3.5 py-2 rounded-lg">Email</a>
+        <a href="https://www.linkedin.com/in/georgy-politov-179241119" target="_blank" rel="noopener"
+           class="btn-primary text-sm px-3.5 py-2 rounded-lg inline-flex items-center gap-2">
+           <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.07 2.07 0 1 1 0-4.15 2.07 2.07 0 0 1 0 4.15zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+           LinkedIn
+        </a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========================== HERO ========================== -->
+<section class="relative pt-20 lg:pt-28 pb-20 lg:pb-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-10 items-start">
+    <div class="lg:col-span-8 reveal">
+      <div class="flex flex-wrap items-center gap-2 mb-6">
+        <span class="chip"><span class="dot"></span>Open to Senior PM roles · B2B SaaS priority</span>
+        <span class="chip" style="border-color:rgba(183,139,255,.25)">AI / ML Products</span>
+        <span class="chip" style="border-color:rgba(52,216,182,.25)">Discovery → 0→1 → Growth</span>
+      </div>
+
+      <h1 class="font-display text-[clamp(2.8rem,7vw,6.2rem)] leading-[0.95] tracking-tight">
+        Senior <span class="italic grad-text">Product Manager</span><br/>
+        building <span class="italic">B2B&nbsp;SaaS</span> &amp; <span class="italic">AI</span> products<br/>
+        that ship, scale, and <span class="italic grad-text">earn trust</span>.
+      </h1>
+
+      <p class="mt-7 max-w-2xl text-white/70 text-lg leading-relaxed">
+        I&rsquo;m <span class="text-white">Georgy Politov</span> — a product manager focused on
+        AI assistants, industrial SaaS, retail-tech platforms and mobile products.
+        I take ambiguous problems from discovery to MVP and first traction,
+        connect business goals with user needs, and make decisions backed by data.
+      </p>
+
+      <div class="mt-9 flex flex-wrap items-center gap-3">
+        <a href="#contact" class="btn-primary inline-flex items-center gap-2 px-5 py-3 rounded-xl font-medium">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+          Download Resume
+        </a>
+        <a href="#contact" class="btn-ghost inline-flex items-center gap-2 px-5 py-3 rounded-xl font-medium">
+          Contact me
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/georgy-politov-179241119" target="_blank" rel="noopener" class="btn-ghost inline-flex items-center gap-2 px-5 py-3 rounded-xl font-medium">
+          LinkedIn
+        </a>
+      </div>
+
+      <!-- Trust bar -->
+      <div class="mt-12 grid grid-cols-2 sm:grid-cols-5 gap-4">
+        <div class="card p-4">
+          <div class="text-xs uppercase tracking-wider text-white/40">Interviews</div>
+          <div class="mt-1 font-display text-3xl" data-counter data-to="60" data-suffix="+">0</div>
+        </div>
+        <div class="card p-4">
+          <div class="text-xs uppercase tracking-wider text-white/40">Unique users</div>
+          <div class="mt-1 font-display text-3xl" data-counter data-to="500" data-suffix="+">0</div>
+        </div>
+        <div class="card p-4">
+          <div class="text-xs uppercase tracking-wider text-white/40">Queries</div>
+          <div class="mt-1 font-display text-3xl" data-counter data-to="1500" data-suffix="+">0</div>
+        </div>
+        <div class="card p-4">
+          <div class="text-xs uppercase tracking-wider text-white/40">Assembly speed</div>
+          <div class="mt-1 font-display text-3xl" data-counter data-to="2.5" data-suffix="×" data-decimals="1">0</div>
+        </div>
+        <div class="card p-4">
+          <div class="text-xs uppercase tracking-wider text-white/40">LTV growth</div>
+          <div class="mt-1 font-display text-3xl" data-counter data-to="20" data-suffix="%">0</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right visual — "Now shipping" status card + orbit -->
+    <aside class="lg:col-span-4 reveal">
+      <div class="card p-5 lg:p-6">
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-accent-500 to-plum grid place-items-center font-display text-xl">G</div>
+            <div>
+              <div class="text-sm">Georgy Politov</div>
+              <div class="text-xs text-white/50">Product Owner · AI/ML — Ontico</div>
+            </div>
+          </div>
+          <span class="chip"><span class="dot"></span>Now shipping</span>
+        </div>
+
+        <div class="mt-5 grid gap-3">
+          <div class="rounded-xl bg-white/[.02] border border-white/5 p-4">
+            <div class="text-xs text-white/40 uppercase tracking-wider">Current focus</div>
+            <div class="mt-1 text-sm leading-relaxed">
+              OnticoGPT — RAG-based AI assistant for software engineers.
+              Semantic search across 6,000+ verified conference talks, citations, and a growing product funnel.
+            </div>
+          </div>
+
+          <!-- Tiny chart -->
+          <div class="rounded-xl bg-white/[.02] border border-white/5 p-4">
+            <div class="flex items-center justify-between text-xs text-white/50">
+              <span>30-day retention</span>
+              <span class="text-mint-400 font-medium">10.6%</span>
+            </div>
+            <svg viewBox="0 0 200 60" class="mt-2 w-full h-14">
+              <defs>
+                <linearGradient id="g1" x1="0" x2="0" y1="0" y2="1">
+                  <stop offset="0%" stop-color="#6366F1" stop-opacity=".5"/>
+                  <stop offset="100%" stop-color="#6366F1" stop-opacity="0"/>
+                </linearGradient>
+              </defs>
+              <path d="M0,45 C20,42 30,38 50,30 C75,20 90,26 110,22 C135,18 150,14 175,10 L200,8 L200,60 L0,60 Z" fill="url(#g1)"/>
+              <path d="M0,45 C20,42 30,38 50,30 C75,20 90,26 110,22 C135,18 150,14 175,10 L200,8" fill="none" stroke="#818CF8" stroke-width="1.5"/>
+            </svg>
+          </div>
+
+          <div class="grid grid-cols-2 gap-3">
+            <div class="rounded-xl bg-white/[.02] border border-white/5 p-3">
+              <div class="text-xs text-white/40">Core funnel</div>
+              <div class="font-display text-2xl">40%</div>
+              <div class="text-[11px] text-white/50">query → sources → video</div>
+            </div>
+            <div class="rounded-xl bg-white/[.02] border border-white/5 p-3">
+              <div class="text-xs text-white/40">NPS (Floks)</div>
+              <div class="font-display text-2xl">80%</div>
+              <div class="text-[11px] text-white/50">industrial users</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mini skills -->
+      <div class="mt-4 flex flex-wrap gap-2">
+        <span class="chip">RAG</span>
+        <span class="chip">LLM Evaluation</span>
+        <span class="chip">CustDev</span>
+        <span class="chip">Funnel · Retention</span>
+        <span class="chip">Roadmapping</span>
+        <span class="chip">GTM</span>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<div class="glow-divider max-w-7xl mx-auto"></div>
+
+<!-- ========================== ABOUT ========================== -->
+<section id="about" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-10">
+    <div class="lg:col-span-4 reveal">
+      <div class="text-xs uppercase tracking-[0.2em] text-white/40">About</div>
+      <h2 class="font-display text-4xl lg:text-5xl mt-3 leading-tight">
+        Product depth, not<br/><span class="italic grad-text">project noise.</span>
+      </h2>
+    </div>
+    <div class="lg:col-span-8 reveal grid md:grid-cols-2 gap-6">
+      <div class="card p-6">
+        <div class="text-white/50 text-xs uppercase tracking-wider">Who I am</div>
+        <p class="mt-2 text-white/80 leading-relaxed">
+          A product manager who works at the intersection of business, users and technology.
+          I thrive on ambiguous problem spaces, especially in B2B SaaS, AI/ML and workflow-heavy products.
+        </p>
+      </div>
+      <div class="card p-6">
+        <div class="text-white/50 text-xs uppercase tracking-wider">What I build</div>
+        <p class="mt-2 text-white/80 leading-relaxed">
+          AI assistants with verified knowledge bases. Industrial SaaS that digitizes shop-floor workflows.
+          Retail-tech platforms that grow LTV. Mobile products that reduce churn and onboard users faster.
+        </p>
+      </div>
+      <div class="card p-6">
+        <div class="text-white/50 text-xs uppercase tracking-wider">How I work</div>
+        <p class="mt-2 text-white/80 leading-relaxed">
+          Discovery-first. CustDev-led. Data-driven with funnel, retention, CAC/LTV, unit economics.
+          I prefer sharp roadmaps over long backlogs, and measurable outcomes over output theatre.
+        </p>
+      </div>
+      <div class="card p-6">
+        <div class="text-white/50 text-xs uppercase tracking-wider">What recruiters get</div>
+        <p class="mt-2 text-white/80 leading-relaxed">
+          A senior operator who can own a product from concept to first revenue, lead cross-functional teams,
+          and translate strategy into weekly shipped outcomes — without losing craft or calm.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== IMPACT SNAPSHOT ========================== -->
+<section id="impact" class="py-16 lg:py-24">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex items-end justify-between gap-6 mb-10 reveal">
+      <div>
+        <div class="text-xs uppercase tracking-[0.2em] text-white/40">Impact snapshot</div>
+        <h2 class="font-display text-4xl lg:text-5xl mt-3 leading-tight">Numbers that tell the <span class="italic grad-text">product story</span>.</h2>
+      </div>
+      <div class="hidden md:block text-sm text-white/40 max-w-xs text-right">Selected, real metrics from shipped products. No vanity math.</div>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-5">
+      <!-- KPI -->
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="10.6" data-decimals="1" data-suffix="%">0</div>
+        <div class="mt-2 text-white/60 text-sm">30-day retention · OnticoGPT launch</div>
+      </div>
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="40" data-suffix="%">0</div>
+        <div class="mt-2 text-white/60 text-sm">Reach core funnel stage · Ontico</div>
+      </div>
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="2.5" data-decimals="1" data-suffix="×">0</div>
+        <div class="mt-2 text-white/60 text-sm">Faster assembly · Floks SaaS</div>
+      </div>
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="80" data-suffix="%">0</div>
+        <div class="mt-2 text-white/60 text-sm">NPS · Floks industrial users</div>
+      </div>
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="20" data-suffix="%">0</div>
+        <div class="mt-2 text-white/60 text-sm">LTV growth · Megainsight</div>
+      </div>
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="50" data-suffix="+">0</div>
+        <div class="mt-2 text-white/60 text-sm">Hypotheses tested · Megainsight</div>
+      </div>
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="15" data-suffix="%">0</div>
+        <div class="mt-2 text-white/60 text-sm">Onboarding completion · Sammy</div>
+      </div>
+      <div class="card p-6 reveal">
+        <div class="font-display text-5xl" data-counter data-to="10" data-suffix="%">0</div>
+        <div class="mt-2 text-white/60 text-sm">Churn reduction · Sammy</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-divider max-w-7xl mx-auto"></div>
+
+<!-- ========================== WORK / CASE STUDY CARDS ========================== -->
+<section id="work" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="flex items-end justify-between gap-6 mb-10 reveal">
+      <div>
+        <div class="text-xs uppercase tracking-[0.2em] text-white/40">Selected product experience</div>
+        <h2 class="font-display text-4xl lg:text-5xl mt-3 leading-tight">Four products. Four <span class="italic grad-text">different bets</span>.</h2>
+      </div>
+      <div class="hidden md:block text-sm text-white/40 max-w-sm text-right">
+        Ontico and Floks are the hero cases — B2B SaaS and AI product work.
+        Megainsight and Sammy show breadth across retail-tech and mobile.
+      </div>
+    </div>
+
+    <!-- HERO CASE #1 - ONTICO -->
+    <article class="card p-6 lg:p-10 mb-6 reveal">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <div class="lg:col-span-7">
+          <div class="flex items-center gap-3 flex-wrap">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-xs tracking-wider uppercase">Hero case · AI/ML · B2B SaaS</span>
+            <span class="chip">Apr 2025 — Present</span>
+            <span class="chip">Product Owner</span>
+          </div>
+          <h3 class="font-display text-3xl lg:text-4xl mt-4 leading-tight">Ontico — <span class="italic">OnticoGPT</span>, an AI assistant for engineers.</h3>
+          <p class="mt-3 text-white/70 leading-relaxed">
+            A RAG-based AI assistant on a verified knowledge base of 6,000+ conference talks.
+            Helps software engineers go from hours of searching to minutes of grounded, cited answers.
+          </p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-5">
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">Problem space</div>
+              <p class="mt-1 text-sm text-white/75">Engineers spend hours stitching answers from scattered talks, docs, and community threads. Trust and source grounding matter as much as speed.</p>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">What I owned</div>
+              <p class="mt-1 text-sm text-white/75">Full product: concept, discovery, MVP, roadmap, analytics, B2B commercial enablement, team OKRs and delivery with dev/ML partners.</p>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">Key actions</div>
+              <ul class="mt-1 text-sm text-white/75 space-y-1">
+                <li>— Reframed from “talk search” to an AI assistant for engineering tasks.</li>
+                <li>— Led 60+ customer interviews to validate value and pricing signals.</li>
+                <li>— Shipped first RAG MVP (chunking, retrieval/ranking, citations).</li>
+                <li>— Built analytics from scratch: retention, funnel, answer quality.</li>
+                <li>— Prepared sales kits and trained the sales team for B2B pilots.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">Outcomes (first two months)</div>
+              <ul class="mt-1 text-sm text-white/75 space-y-1">
+                <li>— <span class="text-white">10.6%</span> 30-day retention without paid marketing.</li>
+                <li>— <span class="text-white">500+</span> unique users · <span class="text-white">1,500+</span> queries.</li>
+                <li>— <span class="text-white">40%</span> of users reach the core funnel stage.</li>
+                <li>— Discovery → MVP in <span class="text-white">6 months</span>.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="chip">RAG</span><span class="chip">LLM evaluation</span><span class="chip">CustDev</span>
+            <span class="chip">Roadmap + OKRs</span><span class="chip">Product analytics</span><span class="chip">B2B sales enablement</span>
+          </div>
+
+          <a href="#ontico" class="mt-6 inline-flex items-center gap-2 text-accent-200 hover:text-white transition">
+            Read the Ontico deep dive
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+
+        <!-- Visual mock — AI assistant interface -->
+        <div class="lg:col-span-5">
+          <div class="mock shadow-card">
+            <div class="bar"><span></span><span></span><span></span>
+              <div class="ml-3 text-[11px] text-white/50 font-mono">onticogpt.ai · /assistant</div>
+            </div>
+            <div class="p-4 grid gap-3">
+              <div class="rounded-xl bg-accent-600/10 border border-accent-500/30 p-3">
+                <div class="text-[11px] text-accent-200 uppercase tracking-wider">Engineer query</div>
+                <div class="text-sm mt-1">How do I design a high-throughput ingestion pipeline with exactly-once semantics?</div>
+              </div>
+              <div class="rounded-xl bg-white/[.03] border border-white/5 p-3">
+                <div class="flex items-center justify-between text-[11px] text-white/50 uppercase tracking-wider">
+                  <span>AI answer · grounded</span>
+                  <span class="text-mint-400">3 sources</span>
+                </div>
+                <div class="text-sm mt-1 text-white/80 leading-relaxed">
+                  Use idempotent producers, partition-aware consumers and a transactional sink.
+                  Prefer <span class="text-white">outbox pattern</span> over dual writes…
+                </div>
+                <div class="mt-3 flex flex-wrap gap-2">
+                  <span class="chip"><span class="dot" style="background:#B78BFF;box-shadow:0 0 10px #B78BFF"></span>HighLoad ’23 · Kafka talk</span>
+                  <span class="chip"><span class="dot"></span>Saint HighLoad · Outbox pattern</span>
+                  <span class="chip"><span class="dot" style="background:#F59E0B;box-shadow:0 0 10px #F59E0B"></span>DevOpsConf · Idempotency</span>
+                </div>
+              </div>
+              <div class="grid grid-cols-3 gap-2">
+                <div class="rounded-lg bg-white/[.02] border border-white/5 p-2 text-center">
+                  <div class="text-[10px] text-white/40 uppercase">Retrieval</div>
+                  <div class="font-mono text-xs">hybrid + rerank</div>
+                </div>
+                <div class="rounded-lg bg-white/[.02] border border-white/5 p-2 text-center">
+                  <div class="text-[10px] text-white/40 uppercase">Quality</div>
+                  <div class="font-mono text-xs">eval harness</div>
+                </div>
+                <div class="rounded-lg bg-white/[.02] border border-white/5 p-2 text-center">
+                  <div class="text-[10px] text-white/40 uppercase">Citations</div>
+                  <div class="font-mono text-xs">verified</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="mt-3 text-xs text-white/40 text-center">AI assistant workflow — representative UI</p>
+        </div>
+      </div>
+    </article>
+
+    <!-- HERO CASE #2 - FLOKS -->
+    <article class="card p-6 lg:p-10 mb-6 reveal">
+      <div class="grid lg:grid-cols-12 gap-8 items-start">
+        <!-- Visual mock — Manufacturing ops -->
+        <div class="lg:col-span-5 order-2 lg:order-1">
+          <div class="mock shadow-card">
+            <div class="bar"><span></span><span></span><span></span>
+              <div class="ml-3 text-[11px] text-white/50 font-mono">floks.pro · /ops-board</div>
+            </div>
+            <div class="p-4 grid gap-3">
+              <div class="grid grid-cols-3 gap-2">
+                <div class="rounded-lg bg-white/[.03] border border-white/5 p-2">
+                  <div class="text-[10px] text-white/40 uppercase">Queue</div>
+                  <div class="font-display text-xl">12</div>
+                </div>
+                <div class="rounded-lg bg-white/[.03] border border-white/5 p-2">
+                  <div class="text-[10px] text-white/40 uppercase">In progress</div>
+                  <div class="font-display text-xl">4</div>
+                </div>
+                <div class="rounded-lg bg-mint-500/10 border border-mint-400/30 p-2">
+                  <div class="text-[10px] text-mint-400 uppercase">Done today</div>
+                  <div class="font-display text-xl">27</div>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-white/[.03] border border-white/5 p-3">
+                <div class="flex items-center justify-between text-[11px] text-white/50 uppercase tracking-wider">
+                  <span>Assembly line · Shop 3</span>
+                  <span class="text-mint-400">2.5× faster</span>
+                </div>
+                <div class="mt-3 space-y-2">
+                  <div>
+                    <div class="flex justify-between text-[11px] text-white/50"><span>Order #A-9821</span><span>68%</span></div>
+                    <div class="h-1.5 rounded bg-white/5 overflow-hidden"><div class="h-full bg-gradient-to-r from-accent-500 to-plum" style="width:68%"></div></div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between text-[11px] text-white/50"><span>Order #A-9834</span><span>42%</span></div>
+                    <div class="h-1.5 rounded bg-white/5 overflow-hidden"><div class="h-full bg-gradient-to-r from-accent-500 to-plum" style="width:42%"></div></div>
+                  </div>
+                  <div>
+                    <div class="flex justify-between text-[11px] text-white/50"><span>Order #A-9840</span><span>12%</span></div>
+                    <div class="h-1.5 rounded bg-white/5 overflow-hidden"><div class="h-full bg-gradient-to-r from-accent-500 to-plum" style="width:12%"></div></div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-2 gap-2">
+                <div class="rounded-lg bg-white/[.02] border border-white/5 p-2">
+                  <div class="text-[10px] text-white/40 uppercase">Integration</div>
+                  <div class="font-mono text-xs">1C · ERP</div>
+                </div>
+                <div class="rounded-lg bg-white/[.02] border border-white/5 p-2">
+                  <div class="text-[10px] text-white/40 uppercase">NPS</div>
+                  <div class="font-mono text-xs">80%</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="mt-3 text-xs text-white/40 text-center">Manufacturing operations interface — representative UI</p>
+        </div>
+
+        <div class="lg:col-span-7 order-1 lg:order-2">
+          <div class="flex items-center gap-3 flex-wrap">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-xs tracking-wider uppercase">Hero case · B2B SaaS · Industrial</span>
+            <span class="chip">Jan 2023 — Dec 2024</span>
+            <span class="chip">Product Manager</span>
+          </div>
+          <h3 class="font-display text-3xl lg:text-4xl mt-4 leading-tight">Floks — <span class="italic">industrial assembly automation</span>, digitized end-to-end.</h3>
+          <p class="mt-3 text-white/70 leading-relaxed">
+            Web-based B2B SaaS that digitizes production workflows: role-based task execution,
+            real-time analytics, 1C integration, and a transparent view of the shop floor.
+          </p>
+
+          <div class="mt-6 grid sm:grid-cols-2 gap-5">
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">Problem space</div>
+              <p class="mt-1 text-sm text-white/75">Opaque paper-based shop-floor processes caused bottlenecks, rework and unclear accountability across teams.</p>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">What I owned</div>
+              <p class="mt-1 text-sm text-white/75">Discovery, product strategy, roadmap, cross-functional team of 6, B2B sales strategy, partner presentations and in-company rollout.</p>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">Key actions</div>
+              <ul class="mt-1 text-sm text-white/75 space-y-1">
+                <li>— 40+ customer interviews across operator and manager personas.</li>
+                <li>— Prototype-first validation before engineering investment.</li>
+                <li>— Delivered 5 of 10 core product features on plan.</li>
+                <li>— Co-designed internal processes: financial, marketing, roadmap planning.</li>
+                <li>— Built B2B sales kits and partner materials.</li>
+              </ul>
+            </div>
+            <div>
+              <div class="text-xs uppercase tracking-wider text-white/40">Outcomes</div>
+              <ul class="mt-1 text-sm text-white/75 space-y-1">
+                <li>— <span class="text-white">2.5×</span> faster assembly at customer sites.</li>
+                <li>— <span class="text-white">NPS 80%</span> among industrial users.</li>
+                <li>— Cross-functional team of <span class="text-white">6</span> aligned and shipping.</li>
+                <li>— Repeatable B2B sales motion with sales kits.</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="mt-6 flex flex-wrap gap-2">
+            <span class="chip">B2B SaaS</span><span class="chip">Workflow digitization</span><span class="chip">CustDev</span>
+            <span class="chip">Cross-functional delivery</span><span class="chip">GTM</span><span class="chip">Enterprise integration</span>
+          </div>
+
+          <a href="#floks" class="mt-6 inline-flex items-center gap-2 text-accent-200 hover:text-white transition">
+            Read the Floks deep dive
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </article>
+
+    <!-- SECONDARY CASES -->
+    <div class="grid md:grid-cols-2 gap-6">
+      <!-- Megainsight -->
+      <article class="card p-6 reveal">
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] tracking-wider uppercase">Retail-tech · B2B SaaS</span>
+          <span class="text-xs text-white/40">Dec 2021 — Dec 2022</span>
+        </div>
+        <h3 class="font-display text-2xl mt-3">Megainsight — <span class="italic">AI marketing automation</span> for offline retail.</h3>
+        <p class="mt-2 text-white/70 text-sm leading-relaxed">
+          Loyalty and white-label mobile app platform for retail chains and gas-station networks.
+          Personalization, retention and average-check growth through continuous experimentation.
+        </p>
+
+        <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+          <div class="rounded-lg bg-white/[.02] border border-white/5 p-3">
+            <div class="font-display text-2xl">+20%</div>
+            <div class="text-[11px] text-white/50">LTV growth</div>
+          </div>
+          <div class="rounded-lg bg-white/[.02] border border-white/5 p-3">
+            <div class="font-display text-2xl">50+</div>
+            <div class="text-[11px] text-white/50">Hypotheses tested</div>
+          </div>
+          <div class="rounded-lg bg-white/[.02] border border-white/5 p-3">
+            <div class="font-display text-2xl">10+</div>
+            <div class="text-[11px] text-white/50">Mobile features shipped</div>
+          </div>
+        </div>
+
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— Validated and prioritized hypotheses on user data and feedback.</li>
+          <li>— Contributed to ~30% growth in average check across several chains.</li>
+          <li>— Improved UX across platform and white-label apps; structured FAQ + support.</li>
+          <li>— Supported B2B SaaS and white-label product sales.</li>
+        </ul>
+
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">Experimentation</span><span class="chip">White-label</span><span class="chip">Retention</span>
+          <span class="chip">Product Analytics</span>
+        </div>
+      </article>
+
+      <!-- Sammy -->
+      <article class="card p-6 reveal">
+        <div class="flex items-center justify-between">
+          <span class="inline-flex items-center gap-2 px-2.5 py-1 rounded-md bg-white/5 border border-white/10 text-[11px] tracking-wider uppercase">Mobile · B2C · Booking</span>
+          <span class="text-xs text-white/40">Within Floks period · iOS app</span>
+        </div>
+        <h3 class="font-display text-2xl mt-3">Sammy Beauty Booking — <span class="italic">mobile</span> for independent pros.</h3>
+        <p class="mt-2 text-white/70 text-sm leading-relaxed">
+          An iOS booking assistant for nail technicians across the US and Europe —
+          scheduling, reminders and a lightweight CRM for independent beauty professionals.
+        </p>
+
+        <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+          <div class="rounded-lg bg-white/[.02] border border-white/5 p-3">
+            <div class="font-display text-2xl">−10%</div>
+            <div class="text-[11px] text-white/50">Churn</div>
+          </div>
+          <div class="rounded-lg bg-white/[.02] border border-white/5 p-3">
+            <div class="font-display text-2xl">+15%</div>
+            <div class="text-[11px] text-white/50">Onboarding completion</div>
+          </div>
+          <div class="rounded-lg bg-white/[.02] border border-white/5 p-3">
+            <div class="font-display text-2xl">+20%</div>
+            <div class="text-[11px] text-white/50">Faster delivery</div>
+          </div>
+        </div>
+
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— Agile delivery (Scrum/Kanban) across cross-functional teams.</li>
+          <li>— Implemented Firebase + Mixpanel; analyzed Retention, MAU, CAC, LTV.</li>
+          <li>— Identified break-even points and contributed to growth strategy.</li>
+          <li>— Partnered on B2C go-to-market and long-term growth thinking.</li>
+        </ul>
+
+        <div class="mt-4 flex flex-wrap gap-2">
+          <span class="chip">Mobile</span><span class="chip">Unit economics</span><span class="chip">Onboarding</span>
+          <span class="chip">Growth</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="glow-divider max-w-7xl mx-auto"></div>
+
+<!-- ========================== DEEP DIVE: ONTICO ========================== -->
+<section id="ontico" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal">
+      <div class="text-xs uppercase tracking-[0.2em] text-white/40">Case study · Deep dive 01</div>
+      <h2 class="font-display text-4xl lg:text-6xl mt-3 leading-[0.95]">
+        Ontico — from “conference talk search”<br/>to an <span class="italic grad-text">AI assistant for engineers</span>.
+      </h2>
+      <p class="mt-5 max-w-3xl text-white/70 leading-relaxed">
+        Ontico is the ecosystem behind HighLoad++, Saint HighLoad, DevOpsConf and other engineering
+        conferences. The internal hypothesis was: engineers spend hours finding answers already buried
+        in 6,000+ talks. We needed to test whether an AI assistant, grounded on that verified corpus,
+        could reduce that to minutes — and whether B2B customers would pay for it.
+      </p>
+    </div>
+
+    <div class="mt-10 grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-4 card p-6 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Context</div>
+        <h3 class="font-display text-2xl mt-1">The starting hypothesis was too narrow.</h3>
+        <p class="mt-3 text-sm text-white/75 leading-relaxed">
+          The original idea was a semantic search over conference talks. Early discovery showed
+          engineers didn’t want “better search” — they wanted <span class="text-white">answers with sources</span>.
+          That reframed the product from a search tool into a cited AI assistant for engineering tasks.
+        </p>
+      </div>
+      <div class="lg:col-span-4 card p-6 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Challenge</div>
+        <h3 class="font-display text-2xl mt-1">Trust, grounding, and a tight MVP window.</h3>
+        <p class="mt-3 text-sm text-white/75 leading-relaxed">
+          Build a product that engineers actually trust: verified sources, transparent citations,
+          defensible answer quality — while shipping from zero to usable MVP in six months and
+          preparing a B2B commercial motion in parallel.
+        </p>
+      </div>
+      <div class="lg:col-span-4 card p-6 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Approach</div>
+        <h3 class="font-display text-2xl mt-1">Discovery-led, RAG-first, metric-driven.</h3>
+        <p class="mt-3 text-sm text-white/75 leading-relaxed">
+          60+ interviews to sharpen the value proposition and personas. RAG-based MVP with careful
+          chunking, hybrid retrieval and explicit citations. Analytics instrumented from day one so
+          every iteration had a measurable north-star.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 card p-6 lg:p-8 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Discovery &amp; product decisions</div>
+        <ol class="mt-4 space-y-4 text-sm text-white/80">
+          <li class="flex gap-4">
+            <div class="shrink-0 w-8 h-8 rounded-lg bg-accent-600/20 border border-accent-500/30 grid place-items-center font-mono text-xs text-accent-200">01</div>
+            <div>
+              <div class="text-white">Reframed the product.</div>
+              Moved from “search over talks” to an AI assistant for engineering tasks,
+              validated via CustDev with senior and mid-level engineers.
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <div class="shrink-0 w-8 h-8 rounded-lg bg-accent-600/20 border border-accent-500/30 grid place-items-center font-mono text-xs text-accent-200">02</div>
+            <div>
+              <div class="text-white">Designed the core loop.</div>
+              Query → grounded answer → opened source → video reference, and tracked each transition as a funnel step.
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <div class="shrink-0 w-8 h-8 rounded-lg bg-accent-600/20 border border-accent-500/30 grid place-items-center font-mono text-xs text-accent-200">03</div>
+            <div>
+              <div class="text-white">Shipped a RAG-based MVP.</div>
+              Dataset prep, chunking, retrieval/ranking, citation logic and an answer-quality feedback loop.
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <div class="shrink-0 w-8 h-8 rounded-lg bg-accent-600/20 border border-accent-500/30 grid place-items-center font-mono text-xs text-accent-200">04</div>
+            <div>
+              <div class="text-white">Analytics from day one.</div>
+              Retention, MAU, funnel conversion, and answer-quality monitoring — built so every roadmap call was data-informed.
+            </div>
+          </li>
+          <li class="flex gap-4">
+            <div class="shrink-0 w-8 h-8 rounded-lg bg-accent-600/20 border border-accent-500/30 grid place-items-center font-mono text-xs text-accent-200">05</div>
+            <div>
+              <div class="text-white">Commercial enablement.</div>
+              Wrote sales kits, prepared B2B proposals and trained the sales team for the first partner pilots.
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="lg:col-span-5 grid gap-5">
+        <div class="card p-6 reveal">
+          <div class="text-xs uppercase tracking-wider text-white/40">Outcomes · first 2 months</div>
+          <div class="mt-4 grid grid-cols-2 gap-3">
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">10.6%</div><div class="text-xs text-white/50 mt-1">30-day retention</div>
+            </div>
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">40%</div><div class="text-xs text-white/50 mt-1">Reach core funnel stage</div>
+            </div>
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">500+</div><div class="text-xs text-white/50 mt-1">Unique users</div>
+            </div>
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">1,500+</div><div class="text-xs text-white/50 mt-1">Queries · no paid marketing</div>
+            </div>
+          </div>
+        </div>
+        <div class="card p-6 reveal">
+          <div class="text-xs uppercase tracking-wider text-white/40">What this says about me</div>
+          <p class="mt-2 text-sm text-white/80 leading-relaxed">
+            I can take an AI product from a fuzzy idea to a measurable, cited, and commercially-ready MVP.
+            I’m comfortable with RAG-specific trade-offs, evaluation, and owning the full loop between product, ML and sales.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-divider max-w-7xl mx-auto"></div>
+
+<!-- ========================== DEEP DIVE: FLOKS ========================== -->
+<section id="floks" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal">
+      <div class="text-xs uppercase tracking-[0.2em] text-white/40">Case study · Deep dive 02</div>
+      <h2 class="font-display text-4xl lg:text-6xl mt-3 leading-[0.95]">
+        Floks — digitizing the shop floor,<br/>
+        one <span class="italic grad-text">role-based workflow</span> at a time.
+      </h2>
+      <p class="mt-5 max-w-3xl text-white/70 leading-relaxed">
+        Floks is a B2B SaaS for industrial companies — turning paper-based assembly and production
+        processes into transparent, role-based digital workflows with real-time analytics and
+        deep 1C integration.
+      </p>
+    </div>
+
+    <div class="mt-10 grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-4 card p-6 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Context</div>
+        <h3 class="font-display text-2xl mt-1">Shop-floor operations ran on tribal knowledge.</h3>
+        <p class="mt-3 text-sm text-white/75 leading-relaxed">
+          Managers lacked visibility into order progress. Operators juggled paper checklists.
+          Small process changes took weeks to propagate and cost real money in rework and delays.
+        </p>
+      </div>
+      <div class="lg:col-span-4 card p-6 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Challenge</div>
+        <h3 class="font-display text-2xl mt-1">Ship B2B SaaS that real factories actually adopt.</h3>
+        <p class="mt-3 text-sm text-white/75 leading-relaxed">
+          Build a product that survives the shop floor: usable by non-technical operators,
+          trusted by managers, integrated with 1C, and worth the switch from status-quo paper flows.
+        </p>
+      </div>
+      <div class="lg:col-span-4 card p-6 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Approach</div>
+        <h3 class="font-display text-2xl mt-1">Prototype-first, role-based, metric-backed.</h3>
+        <p class="mt-3 text-sm text-white/75 leading-relaxed">
+          Validated concepts via prototypes and demos before engineering cycles. Designed role-based
+          flows for operators, leads and managers. Paired product delivery with a B2B sales motion
+          tuned for industrial buyers.
+        </p>
+      </div>
+    </div>
+
+    <div class="mt-10 grid lg:grid-cols-12 gap-6">
+      <div class="lg:col-span-7 card p-6 lg:p-8 reveal">
+        <div class="text-xs uppercase tracking-wider text-white/40">Execution highlights</div>
+        <ul class="mt-4 space-y-3 text-sm text-white/80">
+          <li>— Led discovery across segments; 40+ customer interviews shaped the initial roadmap.</li>
+          <li>— Prioritized 10 core features; delivered 5 of them with a cross-functional team of 6.</li>
+          <li>— Designed and optimized internal processes — financial, marketing and roadmap planning.</li>
+          <li>— Led implementation and rollout inside customer operations, not just software delivery.</li>
+          <li>— Built B2B SaaS sales strategy — sales kits, partner presentations, objection handling.</li>
+        </ul>
+      </div>
+
+      <div class="lg:col-span-5 grid gap-5">
+        <div class="card p-6 reveal">
+          <div class="text-xs uppercase tracking-wider text-white/40">Outcomes</div>
+          <div class="mt-4 grid grid-cols-2 gap-3">
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">2.5×</div><div class="text-xs text-white/50 mt-1">Faster assembly at customer sites</div>
+            </div>
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">80%</div><div class="text-xs text-white/50 mt-1">NPS · industrial users</div>
+            </div>
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">6</div><div class="text-xs text-white/50 mt-1">Cross-functional team led</div>
+            </div>
+            <div class="rounded-xl bg-white/[.03] border border-white/5 p-4">
+              <div class="font-display text-3xl">40+</div><div class="text-xs text-white/50 mt-1">Customer interviews</div>
+            </div>
+          </div>
+        </div>
+        <div class="card p-6 reveal">
+          <div class="text-xs uppercase tracking-wider text-white/40">What this says about me</div>
+          <p class="mt-2 text-sm text-white/80 leading-relaxed">
+            I can own B2B SaaS end-to-end: discovery, delivery, rollout and commercial enablement.
+            I work comfortably with non-digital users, enterprise integrations, and stakeholders
+            who care about ROI — not demos.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-divider max-w-7xl mx-auto"></div>
+
+<!-- ========================== TOOLKIT ========================== -->
+<section id="toolkit" class="py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10">
+    <div class="reveal flex items-end justify-between gap-6 mb-10">
+      <div>
+        <div class="text-xs uppercase tracking-[0.2em] text-white/40">Product toolkit</div>
+        <h2 class="font-display text-4xl lg:text-5xl mt-3 leading-tight">How I <span class="italic grad-text">actually</span> work.</h2>
+      </div>
+      <p class="hidden md:block max-w-sm text-right text-sm text-white/40">
+        Grouped by phase of product work, not buzzwords. Everything here I’ve applied in a shipped product.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-5">
+      <!-- Strategy -->
+      <div class="card p-6 reveal">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-accent-600/15 border border-accent-500/30 grid place-items-center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent-200"><path d="M3 3v18h18"/><path d="m7 14 3-3 4 4 6-6"/></svg>
+          </div>
+          <h3 class="font-display text-xl">Strategy</h3>
+        </div>
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— Product vision &amp; positioning</li>
+          <li>— Roadmapping &amp; OKRs</li>
+          <li>— Market/segment analysis</li>
+          <li>— Competitive analysis</li>
+          <li>— Monetization &amp; pricing thinking</li>
+        </ul>
+      </div>
+
+      <!-- Discovery -->
+      <div class="card p-6 reveal">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-plum/15 border border-plum/30 grid place-items-center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-plum"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          </div>
+          <h3 class="font-display text-xl">Discovery</h3>
+        </div>
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— CustDev · 100+ interviews total</li>
+          <li>— Hypothesis frameworks</li>
+          <li>— Personas, JTBD, CJM, USM</li>
+          <li>— Prototype &amp; demo validation</li>
+          <li>— Problem → opportunity mapping</li>
+        </ul>
+      </div>
+
+      <!-- Analytics -->
+      <div class="card p-6 reveal">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-mint-500/15 border border-mint-400/30 grid place-items-center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-mint-400"><path d="M3 3v18h18"/><rect x="7" y="12" width="3" height="6"/><rect x="12" y="8" width="3" height="10"/><rect x="17" y="4" width="3" height="14"/></svg>
+          </div>
+          <h3 class="font-display text-xl">Analytics</h3>
+        </div>
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— Retention, MAU, Churn, DAU/WAU</li>
+          <li>— CAC, LTV, unit economics, break-even</li>
+          <li>— Funnel analysis &amp; cohort reasoning</li>
+          <li>— Mixpanel, Firebase, custom analytics</li>
+          <li>— Answer/quality evaluation loops</li>
+        </ul>
+      </div>
+
+      <!-- Delivery -->
+      <div class="card p-6 reveal">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-accent-600/15 border border-accent-500/30 grid place-items-center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-accent-200"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18"/><path d="M9 4v16"/></svg>
+          </div>
+          <h3 class="font-display text-xl">Delivery</h3>
+        </div>
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— Cross-functional leadership</li>
+          <li>— Agile · Scrum · Kanban</li>
+          <li>— Backlog prioritization</li>
+          <li>— Stakeholder management</li>
+          <li>— Release planning &amp; rollout</li>
+        </ul>
+      </div>
+
+      <!-- AI/ML Product Work -->
+      <div class="card p-6 reveal">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-plum/15 border border-plum/30 grid place-items-center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-plum"><path d="M12 2a5 5 0 0 0-5 5v2a5 5 0 0 0 5 5 5 5 0 0 0 5-5V7a5 5 0 0 0-5-5Z"/><path d="M9 19h6"/><path d="M12 14v5"/></svg>
+          </div>
+          <h3 class="font-display text-xl">AI / ML Product Work</h3>
+        </div>
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— RAG product design (retrieval, rerank, citations)</li>
+          <li>— Dataset shaping &amp; chunking strategy</li>
+          <li>— LLM evaluation &amp; quality feedback loops</li>
+          <li>— Working with ML teams &amp; contractors</li>
+          <li>— AI product-market fit hypotheses</li>
+        </ul>
+      </div>
+
+      <!-- GTM -->
+      <div class="card p-6 reveal">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-mint-500/15 border border-mint-400/30 grid place-items-center">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-mint-400"><path d="M2 12h20"/><path d="m16 6 6 6-6 6"/></svg>
+          </div>
+          <h3 class="font-display text-xl">GTM &amp; Commercial Enablement</h3>
+        </div>
+        <ul class="mt-4 text-sm text-white/75 space-y-1.5">
+          <li>— B2B SaaS sales strategy</li>
+          <li>— Sales kits, partner decks, proposals</li>
+          <li>— Pricing &amp; packaging thinking</li>
+          <li>— Sales-team enablement &amp; training</li>
+          <li>— White-label product distribution</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-divider max-w-7xl mx-auto"></div>
+
+<!-- ========================== EARLY CAREER ========================== -->
+<section id="early" class="py-16 lg:py-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 reveal">
+    <div class="flex items-end justify-between gap-6 mb-8">
+      <div>
+        <div class="text-xs uppercase tracking-[0.2em] text-white/40">Early career</div>
+        <h2 class="font-display text-3xl lg:text-4xl mt-2 leading-tight">Where the <span class="italic">product instincts</span> started.</h2>
+      </div>
+      <p class="hidden md:block text-sm text-white/40 max-w-sm text-right">
+        Customer-facing and community roles in gaming taught me to listen carefully, write clearly,
+        and turn feedback into product signal.
+      </p>
+    </div>
+
+    <ol class="relative border-l border-white/10 pl-6 space-y-6">
+      <li>
+        <div class="absolute -left-[7px] w-3 h-3 rounded-full bg-accent-500/80 ring-4 ring-accent-500/10"></div>
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="text-white">CM Matters — Founder</span>
+          <span class="text-xs text-white/40">Apr 2021 — Dec 2022</span>
+        </div>
+        <p class="text-sm text-white/60 mt-1">Founded a community-management service for PC and mobile games. Owned client delivery, positioning and operations.</p>
+      </li>
+      <li>
+        <div class="absolute -left-[7px] w-3 h-3 rounded-full bg-white/30"></div>
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="text-white">Firefly Studios — Community &amp; PR Consultant</span>
+          <span class="text-xs text-white/40">Nov 2019 — May 2022</span>
+        </div>
+        <p class="text-sm text-white/60 mt-1">Player support, localization, press &amp; influencer outreach across App Store, Google Play and Steam.</p>
+      </li>
+      <li>
+        <div class="absolute -left-[7px] w-3 h-3 rounded-full bg-white/30"></div>
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="text-white">Fanatee — Community Manager (CodyCross)</span>
+          <span class="text-xs text-white/40">Jul 2019 — Mar 2022</span>
+        </div>
+        <p class="text-sm text-white/60 mt-1">Customer care, product feedback loops and feature-request routing to the product team.</p>
+      </li>
+      <li>
+        <div class="absolute -left-[7px] w-3 h-3 rounded-full bg-white/30"></div>
+        <div class="flex flex-wrap items-center gap-3">
+          <span class="text-white">NeoBricks GmbH — Junior Community Manager</span>
+          <span class="text-xs text-white/40">Aug 2017 — Aug 2018 · Munich</span>
+        </div>
+        <p class="text-sm text-white/60 mt-1">Community, content moderation, translations, game testing and social-marketing planning.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========================== EDUCATION & LANGUAGES ========================== -->
+<section id="education" class="py-16 lg:py-20">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-8">
+    <div class="lg:col-span-6 reveal">
+      <div class="text-xs uppercase tracking-[0.2em] text-white/40">Education</div>
+      <h2 class="font-display text-3xl lg:text-4xl mt-2 leading-tight">Business, international, <span class="italic">pragmatic</span>.</h2>
+
+      <div class="mt-6 grid gap-4">
+        <div class="card p-5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <div class="text-white">Kajaani University of Applied Sciences</div>
+              <div class="text-sm text-white/60">Bachelor’s · Business Administration &amp; Management</div>
+            </div>
+            <span class="text-xs text-white/40">2015 — 2018</span>
+          </div>
+        </div>
+        <div class="card p-5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <div class="text-white">Hochschule Heilbronn — Technik, Wirtschaft und Informatik</div>
+              <div class="text-sm text-white/60">Bachelor’s · International Business &amp; Intercultural Studies</div>
+            </div>
+            <span class="text-xs text-white/40">2016 — 2018</span>
+          </div>
+        </div>
+        <div class="flex flex-wrap gap-2 mt-1">
+          <span class="chip">Digital Marketing · Certificate</span>
+          <span class="chip">SAP training · Certificate</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="lg:col-span-6 reveal">
+      <div class="text-xs uppercase tracking-[0.2em] text-white/40">Languages</div>
+      <h2 class="font-display text-3xl lg:text-4xl mt-2 leading-tight">Comfortable across <span class="italic">four</span> languages.</h2>
+
+      <div class="mt-6 grid grid-cols-2 gap-4">
+        <!-- Russian -->
+        <div class="card p-5">
+          <div class="flex items-center justify-between"><span class="text-white">Russian</span><span class="text-xs text-white/50">Native</span></div>
+          <div class="mt-3 h-1.5 rounded bg-white/5 overflow-hidden"><div class="h-full bg-gradient-to-r from-accent-500 to-plum" style="width:100%"></div></div>
+        </div>
+        <!-- English -->
+        <div class="card p-5">
+          <div class="flex items-center justify-between"><span class="text-white">English</span><span class="text-xs text-white/50">Full Professional</span></div>
+          <div class="mt-3 h-1.5 rounded bg-white/5 overflow-hidden"><div class="h-full bg-gradient-to-r from-accent-500 to-plum" style="width:92%"></div></div>
+        </div>
+        <!-- German -->
+        <div class="card p-5">
+          <div class="flex items-center justify-between"><span class="text-white">German</span><span class="text-xs text-white/50">Limited Working</span></div>
+          <div class="mt-3 h-1.5 rounded bg-white/5 overflow-hidden"><div class="h-full bg-gradient-to-r from-accent-500 to-plum" style="width:55%"></div></div>
+        </div>
+        <!-- French -->
+        <div class="card p-5">
+          <div class="flex items-center justify-between"><span class="text-white">French</span><span class="text-xs text-white/50">Elementary</span></div>
+          <div class="mt-3 h-1.5 rounded bg-white/5 overflow-hidden"><div class="h-full bg-gradient-to-r from-accent-500 to-plum" style="width:30%"></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="glow-divider max-w-7xl mx-auto"></div>
+
+<!-- ========================== CONTACT / FINAL CTA ========================== -->
+<section id="contact" class="py-24 lg:py-36">
+  <div class="max-w-5xl mx-auto px-6 lg:px-10 text-center reveal">
+    <div class="text-xs uppercase tracking-[0.2em] text-white/40">Let’s talk</div>
+    <h2 class="font-display text-4xl lg:text-6xl mt-4 leading-[0.95]">
+      Building a product<br/>that needs a <span class="italic grad-text">senior PM</span>?
+    </h2>
+    <p class="mt-6 max-w-2xl mx-auto text-white/70">
+      I’m open to Senior Product Manager roles — especially in B2B SaaS, AI/ML,
+      and workflow-heavy platforms. Happy to chat about scope, team and product vision.
+    </p>
+
+    <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-3">
+      <a href="mailto:georgypolitov@yahoo.com" class="btn-primary inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 7 9-7"/></svg>
+        georgypolitov@yahoo.com
+      </a>
+      <a href="https://www.linkedin.com/in/georgy-politov-179241119" target="_blank" rel="noopener" class="btn-ghost inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.38-1.85 3.61 0 4.28 2.38 4.28 5.47v6.27zM5.34 7.43a2.07 2.07 0 1 1 0-4.15 2.07 2.07 0 0 1 0 4.15zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+        LinkedIn
+      </a>
+      <button id="copyEmail" class="btn-ghost inline-flex items-center gap-2 px-6 py-3 rounded-xl font-medium">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+        <span id="copyEmailLabel">Copy email</span>
+      </button>
+    </div>
+
+    <div class="mt-10 flex items-center justify-center gap-5 text-xs text-white/40">
+      <span>Open to relocation</span><span class="w-1 h-1 rounded-full bg-white/30"></span>
+      <span>Remote-friendly</span><span class="w-1 h-1 rounded-full bg-white/30"></span>
+      <span>B2B SaaS · AI/ML priority</span>
+    </div>
+  </div>
+</section>
+
+<!-- ========================== FOOTER ========================== -->
+<footer class="border-t border-white/5">
+  <div class="max-w-7xl mx-auto px-6 lg:px-10 py-10 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/40">
+    <div class="flex items-center gap-3">
+      <span class="grid place-items-center w-7 h-7 rounded-md bg-gradient-to-br from-accent-600 to-plum text-white font-display">g</span>
+      <span>© <span id="yr"></span> Georgy Politov. Crafted as a product case-study portfolio.</span>
+    </div>
+    <div class="flex items-center gap-5">
+      <a class="hover:text-white" href="#top">Back to top</a>
+      <a class="hover:text-white" href="mailto:georgypolitov@yahoo.com">Email</a>
+      <a class="hover:text-white" target="_blank" rel="noopener" href="https://www.linkedin.com/in/georgy-politov-179241119">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+</main>
+
+<!-- ========================== SCRIPTS ========================== -->
+<script>
+// Footer year
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+// Reveal on scroll
+const revealObserver = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add('in'); revealObserver.unobserve(e.target); }
+  });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+// Animated counters
+const counterObserver = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (!entry.isIntersecting) return;
+    const el = entry.target;
+    const to = parseFloat(el.dataset.to);
+    const decimals = parseInt(el.dataset.decimals || '0', 10);
+    const suffix = el.dataset.suffix || '';
+    const duration = 1400;
+    const start = performance.now();
+    const fmt = (v) => {
+      const n = decimals ? v.toFixed(decimals) : Math.round(v).toLocaleString('en-US');
+      return n + suffix;
+    };
+    const tick = (now) => {
+      const t = Math.min(1, (now - start) / duration);
+      const eased = 1 - Math.pow(1 - t, 3);
+      el.textContent = fmt(to * eased);
+      if (t < 1) requestAnimationFrame(tick);
+      else el.textContent = fmt(to);
+    };
+    requestAnimationFrame(tick);
+    counterObserver.unobserve(el);
+  });
+}, { threshold: 0.4 });
+document.querySelectorAll('[data-counter]').forEach(el => counterObserver.observe(el));
+
+// Scroll spy for nav
+const sections = ['about','impact','work','ontico','floks','toolkit','contact']
+  .map(id => document.getElementById(id)).filter(Boolean);
+const navLinks = document.querySelectorAll('.nav-link');
+const spy = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      const id = e.target.id;
+      navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+    }
+  });
+}, { rootMargin: '-40% 0px -55% 0px', threshold: 0.01 });
+sections.forEach(s => spy.observe(s));
+
+// Copy email
+const copyBtn = document.getElementById('copyEmail');
+copyBtn?.addEventListener('click', async () => {
+  try {
+    await navigator.clipboard.writeText('georgypolitov@yahoo.com');
+    const label = document.getElementById('copyEmailLabel');
+    const prev = label.textContent;
+    label.textContent = 'Copied!';
+    setTimeout(() => label.textContent = prev, 1600);
+  } catch (e) {}
+});
+</script>
+</body>
+</html>
